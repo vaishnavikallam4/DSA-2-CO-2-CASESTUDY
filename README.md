@@ -27,15 +27,21 @@ to solve the problem.
 ### Teams and Home Stadiums
 
 | Team                             | Home Stadium |
+
 | MI (Mumbai Indians)              | Wankhede Stadium |
+
 | RCB (Royal Challengers Bangalore)| Chinnaswamy Stadium |
+
 | CSK (Chennai Super Kings)        | Chepauk Stadium |
 
 ### Match Schedule
 
 | Match ID|   Match   |    Venue      |
+
 | M1      | MI vs RCB |   Wankhede    |
+
 | M2      | CSK vs MI | Chepauk       |
+
 | M3      | RCB vs CSK| Chinnaswamy   |
 
 
