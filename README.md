@@ -66,7 +66,9 @@ to solve the problem.
 
 Scheduled Matches:
 M1 : MI vs RCB  -> Wankhede
+
 M2 : CSK vs MI  -> Chepauk
+
 M3 : RCB vs CSK -> Chinnaswamy
 
 =================================
